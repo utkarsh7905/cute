@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Celebrate International Cutie Pie Day on January 3rd with your special someone! A whimsical website full of love, hearts, and surprises.">
+    <title>International Cutie Pie Day - January 3rd</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Floating Balloons Container -->
+    <div class="balloons-container" id="balloonsContainer"></div>
+
+    <!-- Paw Print Trail -->
+    <div class="paw-trail" id="pawTrail"></div>
+
+    <!-- Floating Hearts Background -->
+    <div class="floating-hearts" id="floatingHearts"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-video-bg">
+            <video autoplay muted loop playsinline id="heroVideo">
+                <source src="asset/back.mp4" type="video/mp4">
+            </video>
+            <div class="hero-video-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-heart-container">
+                <div class="hero-heart" id="heroHeart">
+                    <div class="heart-glow"></div>
+                </div>
+            </div>
+            <h1 class="title">
+                <span class="title-line">International</span>
+                <span class="title-main">Cutie Pie Day</span>
+            </h1>
+            <p class="subtitle">January 3rd</p>
+            <p class="tagline">A day to celebrate the adorable human who makes your heart flutter</p>
+            <div class="scroll-indicator">
+                <span>Scroll for surprises</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="sparkle sparkle-1"></div>
+            <div class="sparkle sparkle-2"></div>
+            <div class="sparkle sparkle-3"></div>
+            <div class="sparkle sparkle-4"></div>
+            <div class="sparkle sparkle-5"></div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,60 C300,120 600,0 900,60 C1050,90 1150,60 1200,60 L1200,120 L0,120 Z" fill="currentColor">
+            </path>
+        </svg>
+    </div>
+
+    <!-- Celebration Banner -->
+    <section class="celebration" id="celebration">
+        <div class="celebration-video-bg">
+            <video autoplay muted loop playsinline>
+                <source src="asset/did.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="celebration-content">
+            <h2 class="section-title">Today is THE Day!</h2>
+            <p class="celebration-text">Time to shower your cutie pie with all the love in the world</p>
+            <div class="confetti-trigger" id="confettiBtn">
+                <span>Click for celebration!</span>
+                <div class="btn-glow"></div>
+            </div>
+        </div>
+        <div class="celebration-stars">
+            <div class="mini-star mini-star-1"></div>
+            <div class="mini-star mini-star-2"></div>
+            <div class="mini-star mini-star-3"></div>
+        </div>
+    </section>
+
+    <!-- Why You're My Cutie Pie - Flip Cards -->
+    <section class="reasons" id="reasons">
+        <h2 class="section-title">Why You're My Cutie Pie</h2>
+        <p class="section-subtitle">Click each card to discover a sweet reason</p>
+        <div class="cards-container">
+            <div class="flip-card" data-index="1">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-number">1</div>
+                        <div class="card-icon heart-icon"></div>
+                        <span>Click me!</span>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Your smile lights up my entire universe like a thousand stars</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card" data-index="2">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-number">2</div>
+                        <div class="card-icon star-icon"></div>
+                        <span>Click me!</span>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>The way you laugh makes everything feel magical and bright</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card" data-index="3">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-number">3</div>
+                        <div class="card-icon cloud-icon"></div>
+                        <span>Click me!</span>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Your kindness touches everyone around you, including me</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card" data-index="4">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-number">4</div>
+                        <div class="card-icon moon-icon"></div>
+                        <span>Click me!</span>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Even on cloudy days, being with you feels like sunshine</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card" data-index="5">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-number">5</div>
+                        <div class="card-icon bow-icon"></div>
+                        <span>Click me!</span>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>You make the ordinary moments feel extraordinary</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card" data-index="6">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <div class="card-number">6</div>
+                        <div class="card-icon diamond-icon"></div>
+                        <span>Click me!</span>
+                    </div>
+                    <div class="flip-card-back">
+                        <p>Your hugs feel like coming home after a long journey</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Divider -->
+    <div class="section-divider divider-lavender">
+        <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,60 C300,120 600,0 900,60 C1050,90 1150,60 1200,60 L1200,120 L0,120 Z" fill="currentColor">
+            </path>
+        </svg>
+    </div>
+
+    <!-- Fun Facts Carousel -->
+    <section class="fun-facts" id="funFacts">
+        <h2 class="section-title">Did You Know?</h2>
+        <div class="carousel-container">
+            <button class="carousel-btn carousel-prev" id="prevBtn" aria-label="Previous fact">
+                <span></span>
+            </button>
+            <div class="carousel-track-container">
+                <div class="carousel-track" id="carouselTrack">
+                    <div class="carousel-slide">
+                        <div class="fact-card">
+                            <div class="fact-icon love-fact-icon"></div>
+                            <h3>Sweet Origins</h3>
+                            <p>International Cutie Pie Day was created to celebrate those adorable people who make us
+                                smile every single day!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="fact-card">
+                            <div class="fact-icon heart-fact-icon"></div>
+                            <h3>Love Language</h3>
+                            <p>The term "cutie pie" has been used as an endearment since the 1930s. It combines
+                                sweetness with affection!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="fact-card">
+                            <div class="fact-icon star-fact-icon"></div>
+                            <h3>Perfect Timing</h3>
+                            <p>January 3rd falls right after New Year, making it the perfect time to start the year with
+                                love and appreciation!</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <div class="fact-card">
+                            <div class="fact-icon balloon-fact-icon"></div>
+                            <h3>Celebrate Together</h3>
+                            <p>The best way to celebrate? Tell your cutie pie all the reasons they make your world a
+                                sweeter place!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-btn carousel-next" id="nextBtn" aria-label="Next fact">
+                <span></span>
+            </button>
+            <div class="carousel-dots" id="carouselDots"></div>
+        </div>
+    </section>
+
+    <!-- Interactive Love Meter -->
+    <section class="love-meter" id="loveMeter">
+        <div class="love-meter-video-bg">
+            <video autoplay muted loop playsinline>
+                <source src="asset/kind.mp4" type="video/mp4">
+            </video>
+        </div>
+        <h2 class="section-title">Cuteness Level Detector</h2>
+        <p class="section-subtitle">Hold down to measure your cuteness!</p>
+        <div class="meter-container">
+            <div class="meter">
+                <div class="meter-fill" id="meterFill"></div>
+                <div class="meter-marks">
+                    <span>Cute</span>
+                    <span>Super Cute</span>
+                    <span>Ultra Cute</span>
+                    <span>Maximum Cutie Pie!</span>
+                </div>
+            </div>
+            <button class="meter-btn" id="meterBtn">
+                <span>Hold Me!</span>
+            </button>
+            <div class="meter-result" id="meterResult">
+                <p></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paw Print Game -->
+    <section class="paw-game" id="pawGame">
+        <h2 class="section-title">Catch the Paw Prints!</h2>
+        <p class="section-subtitle">Click the paw prints before they disappear!</p>
+        <div class="game-container">
+            <div class="game-stats">
+                <div class="stat">
+                    <span class="stat-label">Score</span>
+                    <span class="stat-value" id="pawScore">0</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Time</span>
+                    <span class="stat-value" id="pawTime">30</span>
+                </div>
+            </div>
+            <div class="game-area" id="gameArea">
+                <div class="game-start" id="gameStart">
+                    <button class="start-game-btn" id="startGameBtn">Start Game!</button>
+                </div>
+                <div class="game-over" id="gameOver">
+                    <h3>Amazing!</h3>
+                    <p>You caught <span id="finalScore">0</span> paw prints!</p>
+                    <p class="game-message" id="gameMessage"></p>
+                    <button class="play-again-btn" id="playAgainBtn">Play Again</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final Section -->
+    <section class="finale" id="finale">
+        <div class="finale-content">
+            <div class="big-heart-display">
+                <div class="big-heart-left"></div>
+                <div class="big-heart-center"></div>
+                <div class="big-heart-right"></div>
+            </div>
+            <h2 class="finale-title">Happy Cutie Pie Day!</h2>
+            <p class="finale-text">May your day be filled with endless love, warm hugs, and sweet moments. You are truly
+                the most wonderful cutie pie in the entire world!</p>
+            <div class="finale-signature">
+                <p>With all my love,</p>
+                <p class="signature">Your Forever Admirer</p>
+            </div>
+        </div>
+        <div class="finale-balloons">
+            <div class="finale-balloon finale-balloon-1"></div>
+            <div class="finale-balloon finale-balloon-2"></div>
+            <div class="finale-balloon finale-balloon-3"></div>
+            <div class="finale-balloon finale-balloon-4"></div>
+            <div class="finale-balloon finale-balloon-5"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-hearts">
+            <div class="footer-heart"></div>
+        </div>
+        <p>Made with love for International Cutie Pie Day</p>
+        <p class="footer-date">January 3rd</p>
+    </footer>
+
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
